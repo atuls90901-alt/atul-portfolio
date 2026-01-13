@@ -60,15 +60,15 @@ export default function Contact() {
           <div className="space-y-5">
             <div className="flex items-center justify-center md:justify-start gap-4 text-sm md:text-lg">
               <FaEnvelope className="text-blue-400" />
-              <span>atulchaudhary.dev@gmail.com</span>
+              <span>atuls90901@gmail.com</span>
             </div>
             <div className="flex items-center justify-center md:justify-start gap-4 text-sm md:text-lg">
               <FaLinkedin className="text-blue-400" />
-              <span>linkedin.com/in/atulchaudhary</span>
+              <span>https://www.linkedin.com/in/atul-c-275510108/</span>
             </div>
             <div className="flex items-center justify-center md:justify-start gap-4 text-sm md:text-lg">
               <FaGithub className="text-blue-400" />
-              <span>github.com/atulchaudhary</span>
+              <span>https://github.com/atuls90901-alt</span>
             </div>
           </div>
         </motion.div>
